@@ -1,0 +1,322 @@
+State Abbr,County,Median_Housing_Value,Median_Property_Taxes_Paid,Effective_Property_Tax_Rate
+AL,Autauga County,197900,564,0.29
+AL,Baldwin County,287000,881,0.31
+AL,Barbour County,109900,415,0.38
+AL,Bibb County,132600,271,0.2
+AL,Blount County,169700,508,0.3
+AL,Bullock County,79400,309,0.39
+AL,Butler County,99700,342,0.34
+AL,Calhoun County,149500,610,0.41
+AL,Chambers County,129700,496,0.38
+AL,Cherokee County,165900,643,0.39
+AL,Chilton County,142300,478,0.34
+AL,Choctaw County,111800,199,0.18
+AL,Clarke County,126400,388,0.31
+AL,Clay County,144700,326,0.23
+AL,Cleburne County,144200,417,0.29
+AL,Coffee County,180300,615,0.34
+AL,Colbert County,161600,604,0.37
+AL,Conecuh County,101300,328,0.32
+AL,Coosa County,111800,303,0.27
+AL,Covington County,142500,358,0.25
+AL,Crenshaw County,108400,347,0.32
+AL,Cullman County,180500,457,0.25
+AL,Dale County,129100,426,0.33
+AL,Dallas County,97400,413,0.42
+AL,DeKalb County,135500,458,0.34
+AL,Elmore County,213600,563,0.26
+AL,Escambia County,122700,485,0.4
+AL,Etowah County,160600,585,0.36
+AL,Fayette County,121200,347,0.29
+AL,Franklin County,128000,432,0.34
+AL,Geneva County,120200,382,0.32
+AL,Greene County,86400,422,0.49
+AL,Hale County,126300,406,0.32
+AL,Henry County,147800,506,0.34
+AL,Houston County,178000,534,0.3
+AL,Jackson County,145800,449,0.31
+AL,Jefferson County,224900,"1,340",0.6
+AL,Lamar County,112700,245,0.22
+AL,Lauderdale County,185800,697,0.38
+AL,Lawrence County,150700,459,0.3
+AL,Lee County,238700,"1,183",0.5
+AL,Limestone County,255100,782,0.31
+AL,Lowndes County,80600,329,0.41
+AL,Macon County,95700,468,0.49
+AL,Madison County,267800,"1,081",0.4
+AL,Marengo County,103400,397,0.38
+AL,Marion County,104300,308,0.3
+AL,Marshall County,183400,699,0.38
+AL,Mobile County,176600,849,0.48
+AL,Monroe County,114900,362,0.32
+AL,Montgomery County,160100,598,0.37
+AL,Morgan County,193000,674,0.35
+AL,Perry County,87700,325,0.37
+AL,Pickens County,123300,356,0.29
+AL,Pike County,149000,403,0.27
+AL,Randolph County,184000,412,0.22
+AL,Russell County,152300,631,0.41
+AL,St. Clair County,218500,666,0.3
+AL,Shelby County,298700,"1,343",0.45
+AL,Sumter County,84100,297,0.35
+AL,Talladega County,137900,509,0.37
+AL,Tallapoosa County,144800,450,0.31
+AL,Tuscaloosa County,233700,754,0.32
+AL,Walker County,131100,357,0.27
+AL,Washington County,152800,357,0.23
+AL,Wilcox County,84200,309,0.37
+AL,Winston County,110500,363,0.33
+AK,Aleutians East Borough,144300,,
+AK,Aleutians West Census Area,419100,"2,969",0.71
+AK,Anchorage Municipality,375900,"4,865",1.29
+AK,Bethel Census Area,120600,,
+AK,Bristol Bay Borough,269800,"1,933",0.72
+AK,Chugach Census Area,330900,"3,033",0.92
+AK,Copper River Census Area,246700,199,0.08
+AK,Denali Borough,262000,,
+AK,Dillingham Census Area,163800,"2,875",1.76
+AK,Fairbanks North Star Borough,282500,"3,570",1.26
+AK,Haines Borough,318900,"2,558",0.8
+AK,Hoonah-Angoon Census Area,278300,"1,159",0.42
+AK,Juneau City and Borough,432500,"4,039",0.93
+AK,Kenai Peninsula Borough,297500,"1,974",0.66
+AK,Ketchikan Gateway Borough,379000,"2,588",0.68
+AK,Kodiak Island Borough,382700,"3,509",0.92
+AK,Kusilvak Census Area,72700,199,0.27
+AK,Lake and Peninsula Borough,166100,,
+AK,Matanuska-Susitna Borough,319200,"3,512",1.1
+AK,Nome Census Area,201000,"3,110",1.55
+AK,North Slope Borough,219600,"2,082",0.95
+AK,Northwest Arctic Borough,162500,199,0.12
+AK,Petersburg Borough,301300,"2,066",0.69
+AK,Prince of Wales-Hyder Census Area,221800,"1,043",0.47
+AK,Sitka City and Borough,442100,"2,086",0.47
+AK,Skagway Municipality,430000,"1,472",0.34
+AK,Southeast Fairbanks Census Area,262800,"1,871",0.71
+AK,Wrangell City and Borough,289700,"1,795",0.62
+AK,Yakutat City and Borough,185000,"1,410",0.76
+AK,Yukon-Koyukuk Census Area,87800,757,0.86
+AZ,Apache County,68500,574,0.84
+AZ,Cochise County,207400,"1,325",0.64
+AZ,Coconino County,413200,"2,008",0.49
+AZ,Gila County,247000,"1,331",0.54
+AZ,Graham County,202700,"1,094",0.54
+AZ,Greenlee County,136300,489,0.36
+AZ,La Paz County,117600,831,0.71
+AZ,Maricopa County,414700,"1,965",0.47
+AZ,Mohave County,253200,"1,229",0.49
+AZ,Navajo County,186100,"1,126",0.61
+AZ,Pima County,286900,"2,248",0.78
+AZ,Pinal County,312100,"1,615",0.52
+AZ,Santa Cruz County,216100,"1,387",0.64
+AZ,Yavapai County,392900,"1,734",0.44
+AZ,Yuma County,195700,"1,281",0.65
+AR,Arkansas County,129400,722,0.56
+AR,Ashley County,88800,542,0.61
+AR,Baxter County,165400,765,0.46
+AR,Benton County,285100,"1,731",0.61
+AR,Boone County,169300,904,0.53
+AR,Bradley County,97000,544,0.56
+AR,Calhoun County,97300,485,0.5
+AR,Carroll County,186300,980,0.53
+AR,Chicot County,90500,494,0.55
+AR,Clark County,147100,839,0.57
+AR,Clay County,88100,459,0.52
+AR,Cleburne County,174600,814,0.47
+AR,Cleveland County,123400,716,0.58
+AR,Columbia County,141700,683,0.48
+AR,Conway County,137000,718,0.52
+AR,Craighead County,198700,"1,084",0.55
+AR,Crawford County,170000,904,0.53
+AR,Crittenden County,155100,934,0.6
+AR,Cross County,104000,574,0.55
+AR,Dallas County,98200,459,0.47
+AR,Desha County,89100,517,0.58
+AR,Drew County,127800,572,0.45
+AR,Faulkner County,211300,"1,201",0.57
+AR,Franklin County,118800,598,0.5
+AR,Fulton County,107200,494,0.46
+AR,Garland County,176400,915,0.52
+AR,Grant County,154500,840,0.54
+AR,Greene County,162200,792,0.49
+AR,Hempstead County,100200,503,0.5
+AR,Hot Spring County,127900,650,0.51
+AR,Howard County,135400,708,0.52
+AR,Independence County,120500,657,0.55
+AR,Izard County,122100,714,0.58
+AR,Jackson County,87300,492,0.56
+AR,Jefferson County,106000,667,0.63
+AR,Johnson County,124800,706,0.57
+AR,Lafayette County,74600,422,0.57
+AR,Lawrence County,91100,445,0.49
+AR,Lee County,77900,409,0.53
+AR,Lincoln County,106100,572,0.54
+AR,Little River County,113400,549,0.48
+AR,Logan County,126900,670,0.53
+AR,Lonoke County,184100,"1,178",0.64
+AR,Madison County,157800,702,0.44
+AR,Marion County,158400,813,0.51
+AR,Miller County,148200,916,0.62
+AR,Mississippi County,115800,646,0.56
+AR,Monroe County,82200,405,0.49
+AR,Montgomery County,136000,522,0.38
+AR,Nevada County,85700,462,0.54
+AR,Newton County,178800,729,0.41
+AR,Ouachita County,99600,500,0.5
+AR,Perry County,129300,672,0.52
+AR,Phillips County,76200,500,0.66
+AR,Pike County,115400,645,0.56
+AR,Poinsett County,101200,519,0.51
+AR,Polk County,122600,541,0.44
+AR,Pope County,161700,918,0.57
+AR,Prairie County,87500,539,0.62
+AR,Pulaski County,199600,"1,562",0.78
+AR,Randolph County,118100,519,0.44
+AR,St. Francis County,87700,474,0.54
+AR,Saline County,211700,"1,335",0.63
+AR,Scott County,110900,456,0.41
+AR,Searcy County,108100,517,0.48
+AR,Sebastian County,166000,"1,081",0.65
+AR,Sevier County,111700,536,0.48
+AR,Sharp County,94600,548,0.58
+AR,Stone County,149400,528,0.35
+AR,Union County,114700,661,0.58
+AR,Van Buren County,122300,562,0.46
+AR,Washington County,266000,"1,465",0.55
+AR,White County,159600,761,0.48
+AR,Woodruff County,96800,558,0.58
+AR,Yell County,131300,679,0.52
+CA,Alameda County,1057400,"8,061",0.76
+CA,Alpine County,466100,"3,190",0.68
+CA,Amador County,422800,"2,939",0.7
+CA,Butte County,408700,"2,819",0.69
+CA,Calaveras County,441800,"3,154",0.71
+CA,Colusa County,375100,"2,481",0.66
+CA,Contra Costa County,830800,"6,903",0.83
+CA,Del Norte County,319600,"1,872",0.59
+CA,El Dorado County,640500,"4,510",0.7
+CA,Fresno County,362600,"2,704",0.75
+CA,Glenn County,338400,"2,190",0.65
+CA,Humboldt County,418800,"2,731",0.65
+CA,Imperial County,279500,"2,348",0.84
+CA,Inyo County,338400,"2,392",0.71
+CA,Kern County,310600,"2,833",0.91
+CA,Kings County,305700,"2,295",0.75
+CA,Lake County,316800,"2,295",0.72
+CA,Lassen County,259500,"1,868",0.72
+CA,Los Angeles County,783300,"5,438",0.69
+CA,Madera County,367700,"2,575",0.7
+CA,Marin County,1390000,"10,001",0.72
+CA,Mariposa County,358000,"2,437",0.68
+CA,Mendocino County,486000,"3,376",0.69
+CA,Merced County,368400,"2,487",0.68
+CA,Modoc County,212000,"1,445",0.68
+CA,Mono County,514300,"3,936",0.77
+CA,Monterey County,723100,"4,782",0.66
+CA,Napa County,838800,"5,840",0.7
+CA,Nevada County,602800,"4,468",0.74
+CA,Orange County,915500,"6,096",0.67
+CA,Placer County,658800,"5,600",0.85
+CA,Plumas County,327400,"2,360",0.72
+CA,Riverside County,510300,"4,189",0.82
+CA,Sacramento County,498900,"3,768",0.76
+CA,San Benito County,751500,"6,078",0.81
+CA,San Bernardino County,475000,"3,346",0.7
+CA,San Diego County,791600,"5,542",0.7
+CA,San Francisco County,1380500,"9,412",0.68
+CA,San Joaquin County,494500,"3,782",0.76
+CA,San Luis Obispo County,777200,"5,475",0.7
+CA,San Mateo County,1494500,"9,167",0.61
+CA,Santa Barbara County,735700,"4,870",0.66
+CA,Santa Clara County,1382800,"9,766",0.71
+CA,Santa Cruz County,1015200,"6,305",0.62
+CA,Shasta County,347200,"2,442",0.7
+CA,Sierra County,334100,"2,590",0.78
+CA,Siskiyou County,284500,"1,880",0.66
+CA,Solano County,589600,"4,408",0.75
+CA,Sonoma County,779000,"5,580",0.72
+CA,Stanislaus County,426600,"3,025",0.71
+CA,Sutter County,399400,"3,111",0.78
+CA,Tehama County,315600,"1,996",0.63
+CA,Trinity County,329000,"1,772",0.54
+CA,Tulare County,303000,"2,213",0.73
+CA,Tuolumne County,406200,"2,737",0.67
+CA,Ventura County,768400,"5,326",0.69
+CA,Yolo County,593800,"4,567",0.77
+CA,Yuba County,380000,"2,865",0.75
+CO,Adams County,458400,"2,770",0.6
+CO,Alamosa County,218800,968,0.44
+CO,Arapahoe County,526000,"2,767",0.53
+CO,Archuleta County,451400,"1,541",0.34
+CO,Baca County,122000,496,0.41
+CO,Bent County,137900,532,0.39
+CO,Boulder County,713900,"3,821",0.54
+CO,Broomfield County,631600,"3,888",0.62
+CO,Chaffee County,598500,"1,664",0.28
+CO,Cheyenne County,187100,863,0.46
+CO,Clear Creek County,572800,"2,160",0.38
+CO,Conejos County,162100,655,0.4
+CO,Costilla County,171300,531,0.31
+CO,Crowley County,106700,525,0.49
+CO,Custer County,358800,"1,300",0.36
+CO,Delta County,318000,986,0.31
+CO,Denver County,586700,"2,596",0.44
+CO,Dolores County,231900,558,0.24
+CO,Douglas County,674000,"3,707",0.55
+CO,Eagle County,814700,"3,339",0.41
+CO,Elbert County,664600,"2,981",0.45
+CO,El Paso County,431000,"1,773",0.41
+CO,Fremont County,282100,"1,081",0.38
+CO,Garfield County,490600,"2,095",0.43
+CO,Gilpin County,512600,"1,177",0.23
+CO,Grand County,507200,"1,763",0.35
+CO,Gunnison County,597200,"1,683",0.28
+CO,Hinsdale County,438800,"1,286",0.29
+CO,Huerfano County,256700,707,0.28
+CO,Jackson County,250000,513,0.21
+CO,Jefferson County,604400,"2,867",0.47
+CO,Kiowa County,148600,862,0.58
+CO,Kit Carson County,221400,"1,141",0.52
+CO,Lake County,401300,"1,544",0.38
+CO,La Plata County,549100,"1,452",0.26
+CO,Larimer County,532200,"2,662",0.5
+CO,Las Animas County,214500,524,0.24
+CO,Lincoln County,232100,886,0.38
+CO,Logan County,228100,"1,072",0.47
+CO,Mesa County,349400,"1,357",0.39
+CO,Mineral County,413000,"1,462",0.35
+CO,Moffat County,262500,"1,129",0.43
+CO,Montezuma County,308100,915,0.3
+CO,Montrose County,357900,"1,280",0.36
+CO,Morgan County,299300,"1,574",0.53
+CO,Otero County,160700,518,0.32
+CO,Ouray County,670100,"1,854",0.28
+CO,Park County,489300,"1,679",0.34
+CO,Phillips County,255300,"1,263",0.49
+CO,Pitkin County,1131200,"4,450",0.39
+CO,Prowers County,150900,494,0.33
+CO,Pueblo County,271800,"1,382",0.51
+CO,Rio Blanco County,243400,837,0.34
+CO,Rio Grande County,215400,893,0.41
+CO,Routt County,756200,"2,490",0.33
+CO,Saguache County,200000,679,0.34
+CO,San Juan County,406900,"1,195",0.29
+CO,San Miguel County,613100,"1,599",0.26
+CO,Sedgwick County,142700,671,0.47
+CO,Summit County,850700,"2,641",0.31
+CO,Teller County,445000,"1,583",0.36
+CO,Washington County,218300,890,0.41
+CO,Weld County,444500,"2,242",0.5
+CO,Yuma County,215600,"1,025",0.48
+CT,Capitol Planning Region,298200,"6,390",2.14
+CT,Greater Bridgeport Planning Region,397000,"8,550",2.15
+CT,Lower Connecticut River Valley Planning Region,359000,"6,326",1.76
+CT,Naugatuck Valley Planning Region,290800,"5,926",2.04
+CT,Northeastern Connecticut Planning Region,281300,"4,340",1.54
+CT,Northwest Hills Planning Region,311700,"5,609",1.8
+CT,South Central Connecticut Planning Region,328300,"6,676",2.03
+CT,Southeastern Connecticut Planning Region,293900,"5,146",1.75
+CT,Western Connecticut Planning Region,625400,"9,222",1.47
+DE,Kent County,290600,"1,331",0.46
+DE,New Castle County,329800,"2,444",0.74
+DE,Sussex County,353300,"1,171",0.33

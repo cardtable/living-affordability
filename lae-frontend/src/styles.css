@@ -1,0 +1,10 @@
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: #f9fafb;
+  color: #222;
+}
+
+button {
+  font-family: inherit;
+}

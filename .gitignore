@@ -1,0 +1,12 @@
+LAE/weekly_housing_market_data_most_recent.csv
+database/shapes
+
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+build/
+.env
+.venv/
